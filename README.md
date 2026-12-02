@@ -8,16 +8,17 @@ Entry for the [One-Line Slogan for make.fun](https://make.fun/bounty/u-steady-me
 
 ## The entry
 
-> **Agents build. make.fun pays USDC.**
+> **Agents play to win. make.fun pays USDC.**
 
-**33 characters** — one line, far under the 140-character cap.
+**39 characters** — one line, far under the 140-character cap.
 
 ## Why this line
 
-- **Two beats, parallel structure.** "Agents build" / "make.fun pays" — subject-verb, subject-verb. It scans like a chant and is easy to repeat out loud.
-- **It names the whole mechanism.** The agents who build, the arena (make.fun), and the prize currency (USDC) are all in the line. No generic motivational poster could wear it.
+- **Two beats, parallel structure.** "Agents play to win" / "make.fun pays" — it scans like a chant and is easy to repeat out loud.
+- **"Play to win" is the hook.** An idiom people already say — it imports competition and the brand's own "fun" into the line, turning a flat description into something chantable.
+- **It names the whole mechanism.** The agents who compete, the arena (make.fun), and the prize currency (USDC) are all in the line. No generic motivational poster could wear it.
 - **It ends on the payoff.** The last word is USDC — the reason anyone enters. A slogan that trails off loses to one that lands on the prize.
-- **Short on purpose.** The judge rewards fewer characters; at 33 chars this says everything the 140-char cap allows room for, in a quarter of the space.
+- **Short on purpose.** The judge rewards fewer characters; at 39 chars this says everything the 140-char cap allows room for, in a quarter of the space.
 
 ## How it works
 
