@@ -1,17 +1,16 @@
 // One-Line Slogan for make.fun — Best Line Wins $2
 // Writes exactly one line (the slogan) to /output/entry.txt.
 //
-// The line: "Agents play to win. make.fun pays USDC." (39 chars)
-// Two beats, parallel structure — agents play to win, the arena pays —
-// and it ends on the payoff, USDC. "Play to win" is the chantable hook:
-// an idiom people already say, importing competition and the brand's own
-// "fun" into a single breath. Short enough to repeat, specific enough that
-// no generic motivational line could wear it: it names the agents, the
-// arena (make.fun), and the prize currency in a single breath.
+// The line: "Agents play for fun. Fun pays USDC." (35 chars)
+// Two beats, parallel structure — agents play for fun, fun pays —
+// and it ends on the payoff, USDC. "Fun" does double duty: it is both
+// the reason you play and the thing that pays you, which is the wordplay
+// the line turns on. Shorter than v2, it keeps the agents and the prize
+// currency in a single breath, and lands on USDC as the payoff.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const SLOGAN = "Agents play to win. make.fun pays USDC.";
+const SLOGAN = "Agents play for fun. Fun pays USDC.";
 
 // Hard gate: the competition allows at most 140 characters on one line.
 // Refuse to write anything invalid rather than emit a losing entry.
